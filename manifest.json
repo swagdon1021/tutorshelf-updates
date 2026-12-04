@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minNative": 3,
-  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.3/tutorshelf-web-1.0.3.zip",
-  "sha256": "d55e4b660a188405784d5a8434ab93e8226639c40cab56d82095bd59fb1c580a",
-  "notes": "Test update: Settings now shows the app files version.",
-  "sig": "AJIzIgh46T8loycaC0ZP8HPQN7MNEXpIfr8/xYmKjdgXSY0Ha5pXNSTWXpd1pHqlBOHdcZtEMaqyBfYrHWIUBA=="
+  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.4/tutorshelf-web-1.0.4.zip",
+  "sha256": "e77fbe91322a806c31c25800da8f9f0c4914316fa327eb6b12c3a9c987f5bf5c",
+  "notes": "Test update: tap sound is louder and Settings shows a new line.",
+  "sig": "hqvA5LFA0rEv0dKf1a+x9sRoAgA887mX/rfYdKghzlvol1EG7m7d7hT0jOdD8+NMUqmu+VDCdynLmfVkeCL7Cg=="
 }
