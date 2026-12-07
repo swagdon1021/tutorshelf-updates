@@ -1,8 +1,9 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "minNative": 3,
-  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.5/tutorshelf-web-1.0.5.zip",
-  "sha256": "44ef72c1d760fef6190f09b0d1efb871795bf65c6f85c88fe563936b2b23a4ff",
-  "notes": "Parents are told only when a student is absent. The app also checks for updates more often.",
-  "sig": "uzJEaHdDJM3Meb9veqgfYoXC1yR+/pkJqYG7pSEIzjz8TNRm9Dq/mtKcVaUWF4CW/wsyl0El9gJNxEGVAX9ECA=="
+  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.6/tutorshelf-web-1.0.6.zip",
+  "sha256": "4c72fb2294a5a1f029293f56be902dc34edf11cda6a9e5fbd3336c88babfd04f",
+  "notes": "New update screen: green progress bar with percent, MB and time left, and a Hide button.",
+  "size": 12964633,
+  "sig": "4G0w6upJV2KoAJNJLnJD9rFSZPbpZBNK/GiSgtUXn9+UdDA8qY//BV55PsoCYUMLlu5VO1J0SyDQ9VtjZV7WCg=="
 }
