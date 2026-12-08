@@ -1,9 +1,9 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "minNative": 3,
-  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.6/tutorshelf-web-1.0.6.zip",
-  "sha256": "4c72fb2294a5a1f029293f56be902dc34edf11cda6a9e5fbd3336c88babfd04f",
-  "notes": "New update screen: green progress bar with percent, MB and time left, and a Hide button.",
-  "size": 12964633,
-  "sig": "4G0w6upJV2KoAJNJLnJD9rFSZPbpZBNK/GiSgtUXn9+UdDA8qY//BV55PsoCYUMLlu5VO1J0SyDQ9VtjZV7WCg=="
+  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.7/tutorshelf-web-1.0.7.zip",
+  "sha256": "0d52205c61c4fb8840c4a80b23f5180f7389c85768f4d51228c3c510f86bb24d",
+  "notes": "Premium layout fix: the Add a class time sheet no longer hides the Time field. Also a safety change for the Home header and class list.",
+  "size": 12964928,
+  "sig": "WuU83+CjU1xaQ7QzQQUTyvMCoRCmuZh7C3DnBcStWzJLei+5/pdCLAuvlr7Of1wMEACm+OPIKavKDl2T5uZUAw=="
 }
