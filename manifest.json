@@ -1,9 +1,9 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "minNative": 3,
-  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.9/tutorshelf-web-1.0.9.zip",
-  "sha256": "c4ce6f97d41b1e7585e01985f78ad2d806654933459b87a4c9b3404966ef8a59",
-  "notes": "Several teachers per center, chat files up to 500 MB, voice notes, Delete for me. Chat files are removed after 30 days.",
-  "size": 13213436,
-  "sig": "E6uDD3O95JO21OIslZhiKexr6uYNupFThDIRArTEUGPSBVF8D5J4L3J19Eq4AguvJUFM324b2QyNvDJi5/H3AQ=="
+  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.10/tutorshelf-web-1.0.10.zip",
+  "sha256": "12f29530d82dff2866365f301ce39716745c75a36989419fa85eb650003a3197",
+  "notes": "Birthday wishes, group chat redo, switch accounts, chat works offline. Notification dates fixed. Chat files are removed after 30 days.",
+  "size": 13236239,
+  "sig": "6bbTu0LUrtUDVRpFP3Gh2H82uMFlPd4jbVo2hhot3MZqEbfdttgy7Opur1T5vjAUXsNouXef51W78cRU/7WUBQ=="
 }
