@@ -1,9 +1,9 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "minNative": 3,
-  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.8/tutorshelf-web-1.0.8.zip",
-  "sha256": "badaf2041e0613a180e106e94915c938b1a122fa5ff71f5303245bd992df6ecc",
-  "notes": "Settings now has a Check for update button. Later hides the update only until you reopen the app. Clearer update messages and safer chat sync.",
-  "size": 12966592,
-  "sig": "x+k3gTZmlXuSmtcTxGmlAlMA63mzQdZl7EmixcvMjSHtMKfQuvkUPyE2+DgD4eYRR47Mxd2HtYm2V0V65wCVAA=="
+  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.9/tutorshelf-web-1.0.9.zip",
+  "sha256": "c4ce6f97d41b1e7585e01985f78ad2d806654933459b87a4c9b3404966ef8a59",
+  "notes": "Several teachers per center, chat files up to 500 MB, voice notes, Delete for me. Chat files are removed after 30 days.",
+  "size": 13213436,
+  "sig": "E6uDD3O95JO21OIslZhiKexr6uYNupFThDIRArTEUGPSBVF8D5J4L3J19Eq4AguvJUFM324b2QyNvDJi5/H3AQ=="
 }
