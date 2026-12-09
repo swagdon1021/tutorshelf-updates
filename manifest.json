@@ -1,9 +1,9 @@
 {
-  "version": "1.0.16",
+  "version": "1.0.17",
   "minNative": 3,
-  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.16/1-tutorshelf-web-1.0.16.zip",
-  "sha256": "2aa9fe1ae197411aed2f7e1a6beb9e06b3db518fdb9cc47e8defbeab08984ffb",
-  "notes": "Chat redone: message menu, photo viewer, reply, pin, star, message info. Add class fixes, new home header layouts, group settings screen. Chat files are removed after 30 days.",
-  "size": 13237751,
-  "sig": "S1v87CbRcxRJhzp2myAabQzkGcKvPzz9U+Ma9AF6zHCdW6gh/MllSm2tfeZy8IMdrjPwAVIv7eyS/bfsINUjAw=="
+  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.17/1-tutorshelf-web-1.0.17.zip",
+  "sha256": "06caf8afc0c1dd5b2ad8db869e87d2deeeec180bda4e9204a89ae3bf199c13bf",
+  "notes": "Chat opens on a list of class groups. New Premium header. Teachers can remove students. Students can ask to leave.",
+  "size": 13248500,
+  "sig": "W2jxFmMUXIJ0ssQ5/hlsLDUUStnaNzCtWO6T82Pu65NSjnvre3xA1CyNW90KeZqStd6ouKLkst/e2LaHusNrCQ=="
 }
