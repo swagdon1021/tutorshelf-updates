@@ -1,9 +1,9 @@
 {
-  "version": "1.0.17",
+  "version": "1.0.18",
   "minNative": 3,
-  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.17/1-tutorshelf-web-1.0.17.zip",
-  "sha256": "06caf8afc0c1dd5b2ad8db869e87d2deeeec180bda4e9204a89ae3bf199c13bf",
-  "notes": "Chat opens on a list of class groups. New Premium header. Teachers can remove students. Students can ask to leave.",
-  "size": 13248500,
-  "sig": "W2jxFmMUXIJ0ssQ5/hlsLDUUStnaNzCtWO6T82Pu65NSjnvre3xA1CyNW90KeZqStd6ouKLkst/e2LaHusNrCQ=="
+  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.18/1-tutorshelf-web-1.0.18.zip",
+  "sha256": "65a1244298a4a7f19cf6aef6dbe0e4fa0cc13f758c252bffd26d91bd9dd21a06",
+  "notes": "Photo zoom with pinch, double tap and drag. Tapping a file no longer opens the Share sheet. A single tap on a message does not open the menu, only a long press does. Bigger back arrow. Bottom of screens no longer cut off. Reminder rows have proper spacing. Easier to read labels in dark mode.",
+  "size": 13250867,
+  "sig": "XU0kUshE4Rl9Z6rdO5ECKRBIiHUsoZCafVglADseQoVu2xBBzswUskRy7Cqo9xzVt+U45mYgYHJZMKZVkwaCBg=="
 }
