@@ -1,9 +1,9 @@
 {
-  "version": "1.0.34",
+  "version": "1.0.35",
   "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.34.zip",
-  "sha256": "3179f43293eb352a84857fae3fbf9d3b4e0399bcb28983efd8b74830f7a5b743",
-  "notes": "Class and attendance alerts at both lead times, one reminders switch, Stop on the alert itself. Student Home schedules its alerts on first open.",
-  "size": 13315703,
-  "sig": "TUSmH3H44DzFNSBrpNDhZlHoq1eRx0C/D8fClV/YkSto52QPywI39+4lotNwemdnrm4S27o0KvKu6eT/eiCTDg=="
+  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.35.zip",
+  "sha256": "db24d1343152ce3d596e67269fd24948b6de29a30894a5351b88def7af81b354",
+  "notes": "Sign-in now restores the centre this account owns from the server, so a reinstall no longer asks an owner to create it again. Update offer only when a build is strictly newer.",
+  "size": 13316356,
+  "sig": "VQ1g94QNZQSRZGg9rZ75Te7Bjt4R94UbflbudS/1FyOZYP16sysSkTZKDozwNlGiLXQiyNymxj9KtUskMlfADw=="
 }
