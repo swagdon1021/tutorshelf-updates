@@ -1,9 +1,9 @@
 {
-  "version": "1.0.18",
-  "minNative": 3,
-  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.18/1-tutorshelf-web-1.0.18.zip",
-  "sha256": "65a1244298a4a7f19cf6aef6dbe0e4fa0cc13f758c252bffd26d91bd9dd21a06",
-  "notes": "Photo zoom with pinch, double tap and drag. Tapping a file no longer opens the Share sheet. A single tap on a message does not open the menu, only a long press does. Bigger back arrow. Bottom of screens no longer cut off. Reminder rows have proper spacing. Easier to read labels in dark mode.",
-  "size": 13250867,
-  "sig": "XU0kUshE4Rl9Z6rdO5ECKRBIiHUsoZCafVglADseQoVu2xBBzswUskRy7Cqo9xzVt+U45mYgYHJZMKZVkwaCBg=="
+  "version": "1.0.28",
+  "minNative": 4,
+  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.28.zip",
+  "sha256": "a05b314261835c9f0152d5afecfd81789fb509377265874964129531b8264f48",
+  "notes": "App files only, your installed app does not change. Fixes a screen redraw when new data arrives, shows the real version in Logged-in devices, and removes two old version labels.",
+  "size": 13309304,
+  "sig": "WCElyTSr+ulSX9s7S/yW8F7F6NQYvVxj81gO4v3Y7AgE+pIR3iMnyEWHxaKcP2SxS9uznsk7iXqy2rzA+ZWYCg=="
 }
