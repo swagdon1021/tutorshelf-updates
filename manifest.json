@@ -1,9 +1,9 @@
 {
-  "version": "1.0.39",
-  "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.39.zip",
-  "sha256": "b14045f1421bc43d844814ac1416823066d5a053145da9324455857f75fcee6e",
-  "notes": "Update popup: every fresh app open offers a newer update again. Later hides it until the app is closed and reopened.",
-  "size": 13338608,
-  "sig": "p4qm+PEf831SaX/haxhUTK7y27hLik+1dbVFZtMQw4tOeSF7yvVwzoB3EP235A/cl/uugCRkDl2TCZ3rq2aMCA=="
+ "version": "1.0.40",
+ "minNative": 4,
+ "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.40.zip",
+ "sha256": "74e672b5fba0f3ebca5633d8797df1ee7bc49f73f8f436b421859bd976175359",
+ "notes": "A finished class you marked now shows as Completed instead of Missed.",
+ "size": 13340015,
+ "sig": "HylbY5tUsIuGh4ose7VjjDxsDURjkZC9t5OVeP322bwzfnyhduRN3MPxnpPlpa6tnd+/4OZK+v+jPuWNp6IeDA=="
 }
