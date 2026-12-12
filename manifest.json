@@ -1,9 +1,9 @@
 {
-  "version": "1.0.42",
+  "version": "1.0.43",
   "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.42.zip",
-  "sha256": "cc68caf2188365bfc1c6e7689b9c0c4fbd20ddecdab404b36e19bad3e283c18d",
-  "notes": "Chat shows the class in the header, chats list newest first, and ticks count only your own class. Reminders clear when you switch account.",
-  "size": 13342089,
-  "sig": "d77u2tcK4mOP1k3tHpKaVXraaTKMo9vRC4hlSFYPMM0N6oeT3XZ63kk7hu+U128LbhUdogm1HSJJKYmfVgUkDQ=="
+  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.43.zip",
+  "sha256": "228e478dcc62b2d0951c71a17177cfc5457a0a79c7b21fbd2adb2d33c509caf4",
+  "notes": "See anyone in your centre: students open their teachers, teachers open students and other teachers, extra teachers open the head and colleagues. Plus the new email code screen.",
+  "size": 13371908,
+  "sig": "tIh/RLeSDfRa9OlTKtMZFuz/9LmosndNg2ocVzK+mcjOHM/kilXoLwasLwbB9ttcsNCqLLlrLNHcrRgxfih2DQ=="
 }
