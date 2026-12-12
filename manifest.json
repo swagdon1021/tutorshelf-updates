@@ -1,9 +1,9 @@
 {
-  "version": "1.0.43",
+  "version": "1.0.44",
   "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.43.zip",
-  "sha256": "228e478dcc62b2d0951c71a17177cfc5457a0a79c7b21fbd2adb2d33c509caf4",
-  "notes": "See anyone in your centre: students open their teachers, teachers open students and other teachers, extra teachers open the head and colleagues. Plus the new email code screen.",
-  "size": 13371908,
-  "sig": "tIh/RLeSDfRa9OlTKtMZFuz/9LmosndNg2ocVzK+mcjOHM/kilXoLwasLwbB9ttcsNCqLLlrLNHcrRgxfih2DQ=="
+  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.44.zip",
+  "sha256": "6e0e0dfaf1c94ee458220f847995b0968317662cf7e18a28c5e232249be84fce",
+  "notes": "Tap sound is now a setting, off by default.",
+  "size": 13373755,
+  "sig": "IhKm8SmJeodD3U/2/xQkL15YA1e7Ve5/yCi4oJUpHTPHP4g+Xn1PX8vsneBUMXLGY/JKBI9nsCt/H3IYlZHFDA=="
 }
